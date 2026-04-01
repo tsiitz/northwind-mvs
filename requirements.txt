@@ -1,0 +1,12 @@
+# Northwind MVS — Python Script Dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── Required for nw_access_load.py (Windows only) ─────────────────────────────
+# Connects Python to the MS Access ODBC driver to create/populate .accdb files.
+# Also requires the free Microsoft Access Database Engine 2016 Redistributable:
+# https://www.microsoft.com/en-us/download/details.aspx?id=54920
+pyodbc>=4.0.39
+
+# ── Standard library only (no extra installs needed) ──────────────────────────
+# nw_extract.py uses only: csv, sqlite3, argparse, os, sys, pathlib, datetime
+# All are part of the Python standard library (Python 3.8+).

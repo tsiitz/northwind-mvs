@@ -1,0 +1,17 @@
+# Place your Northwind CSV source files here.
+#
+# Download from:
+#   https://github.com/gordonkjlee/northwind-csv-sample-data
+#
+# Expected files:
+#   customers.csv
+#   orders.csv
+#   order details.csv  (or order_details.csv)
+#   products.csv
+#   employees.csv
+#   suppliers.csv
+#   categories.csv
+#   shippers.csv
+#
+# These files are NOT committed to this repository.
+# See README.md > Quick Start > Get the Northwind Data.

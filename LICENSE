@@ -1,0 +1,52 @@
+MIT License
+
+Copyright (c) 2025 Northwind MVS Project Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+────────────────────────────────────────────────────────────────────────────────
+NORTHWIND DATABASE NOTICE
+────────────────────────────────────────────────────────────────────────────────
+The Northwind Traders sample database schema and associated data are the
+intellectual property of Microsoft Corporation. The original Northwind database
+was created by Microsoft as a sample database for Access and SQL Server.
+
+This project does NOT include any Northwind data files. Users must obtain their
+own copy of the Northwind data from Microsoft or from the open-source community
+re-exports listed in the README. Use of the Northwind schema and data is
+subject to Microsoft's original sample database terms of use.
+
+────────────────────────────────────────────────────────────────────────────────
+THIRD-PARTY SOFTWARE NOTICES
+────────────────────────────────────────────────────────────────────────────────
+This project is designed to run on the following open-source platforms:
+
+MVS TK5 — created by Rob Prins, based on TK4- by Jürgen Winkelmann and TK3 by
+Volker Bandke. Available at https://www.prince-webdesign.nl/tk5
+
+Hercules System/370 Emulator — open source software. SDL Hyperion version
+maintained at https://sdl-hercules-390.github.io/html/
+
+KICKS for TSO — created by Michael Noel. Available at
+https://github.com/moshix/kicks and http://www.kicksfortso.com
+KICKS is used and distributed in accordance with its included license.
+
+All third-party software is used under their respective open-source licenses.
+This project is an independent work and is not affiliated with, endorsed by,
+or sponsored by IBM, Microsoft, or any other corporation.
